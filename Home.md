@@ -1,1 +1,3 @@
-Welcome to the sinkmod-lua wiki!
+## Function Reference
+
+[Audio](https://github.com/TheSink/sinkmod-lua/wiki/Audio)
