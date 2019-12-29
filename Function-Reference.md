@@ -1,1 +1,0 @@
-This is the base function reference for sinkmod's Lua system.
