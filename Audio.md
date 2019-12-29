@@ -30,3 +30,6 @@ Sets the volume of the specified audio channel.
 
 ### ``SetAudioPitch(int ChannelNumber, float Pitch)``
 Sets the pitch of the specified audio channel.
+
+### ``DestroyAudio(int ChannelNumber)``
+Permanently destroys the audio channel.
