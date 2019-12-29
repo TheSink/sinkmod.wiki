@@ -1,0 +1,32 @@
+These are all functions related to playing, stopping, and modifying audio in-game.
+
+### ``PlaySound(string FileName[, int Volume, int Pitch, int StartTime])``
+
+The PlaySound function is the most basic method of playing an audio file. It simply creates the audio with the settings provided and plays it. This function offers no way of referring back to it later to re-start it, modify any settings, or stop it. This is less expensive than using audio channels.
+
+# Audio Channels
+Audio channels are the primary method of creating audio in sinkmod that can be referenced later on in your code. This means you can create a sound file, play/stop it at any time, and modify it's settings.
+
+### ``CreateAudioChannel(string FileName)``
+
+**Returns:** ``int ChannelNumber``
+This function spawns an audio component and adds it to an internal array that can be referenced later on. ChannelNumber will need to be saved in order for the sound to be called back later.
+Example:
+```lua
+local ImportantSound = CreateAudioChannel("beep.ogg")
+SetAudioVolume(ImportantSound, 0.5)
+PlayAudio(ImportantSound)
+```
+The above code will create the audio channel as ImportantSound, which will become the saved audio's index inside said internal array. This value can then be called back with the functions listed below and modified.
+
+### ``PlayAudio(int ChannelNumber[, float StartTime])``
+Begins playback of an audio channel with the specified ChannelNumber and at the specified start time.
+
+### ``StopAudio(int ChannelNumber)``
+Stops playback of an audio channel with the specified ChannelNumber.
+
+### ``SetAudioVolume(int ChannelNumber, float Volume)``
+Sets the volume of the specified audio channel.
+
+### ``SetAudioPitch(int ChannelNumber, float Pitch)``
+Sets the pitch of the specified audio channel.
