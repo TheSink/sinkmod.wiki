@@ -28,6 +28,12 @@ Stops playback of an audio channel with the specified ChannelNumber.
 ### ``SetAudioVolume(int ChannelNumber, float Volume)``
 Sets the volume of the specified audio channel.
 
+### ``FadeInAudio(int ChannelNumber, float Duration, float ResultVolume)``
+Increases the volume on a linear scale from the current volume to the ResultVolume in the length specified.
+
+### ``FadeOutAudio(int ChannelNumber, float Duration, float ResultVolume)``
+Decreases the volume on a linear scale from the current volume to the ResultVolume in the length specified.
+
 ### ``SetAudioPitch(int ChannelNumber, float Pitch)``
 Sets the pitch of the specified audio channel.
 
