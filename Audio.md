@@ -39,3 +39,14 @@ Sets the pitch of the specified audio channel.
 
 ### ``DestroyAudio(int ChannelNumber)``
 Permanently destroys the audio channel.
+
+# Raw Frequencies
+
+### ``CreateRawFrequency(str WaveType, float Frequency, float Amplitude)``
+
+**Returns:** ``int ChannelNumber``
+
+This function is similar to CreateAudioChannel, but spawns a built-in sound file dependent on the values submitted.
+Accepted WaveTypes (case insensitive) include: sine, square, and sawtooth. Frequency is entered as Hz, and amplitude entered as a normal volume value with 100% being 1. **The sound is immediately played once it has been spawned**.
+
+You can then use the above audio channel functions to modify the audio after it is created. You can use SetAudioPitch() to change the frequency, but keep in mind the resulting value will be the pitch divided by 1000 as the base audio is set to 1000 Hz (so a pitch of 0.85 will be 850 Hz).
