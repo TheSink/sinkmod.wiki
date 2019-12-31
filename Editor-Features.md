@@ -14,6 +14,10 @@ You can also save and load files to directories by placing it before the file na
 
 **Make sure that when saving a file, you append .lua to the end of the file name.** If you do not do this, you will still be able to save/load it but it won't be able to execute in-game without the use of the Lua prompt (such as autorun scripts).
 
+## Line/Column Counter
+The line/column counter will display the position of the cursor in the code box.
+![](https://i.imgur.com/qk7ORsI.png)
+
 ## Output Box
 The output box displays whatever is returned by the script that is being executed. In the below example, a random number is selected, either 1 or 2. The output informs you of if the selection made was 1 or not.
 ![](https://i.imgur.com/vroYNgS.png)
