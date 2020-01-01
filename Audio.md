@@ -37,6 +37,9 @@ Decreases the volume on a linear scale from the current volume to the ResultVolu
 ### ``SetAudioPitch(int ChannelNumber, float Pitch)``
 Sets the pitch of the specified audio channel.
 
+### ``SetLowPassFilter(int ChannelNumber, bool Enabled[, float Frequency])``
+Applies a low pass filter to the audio, attenuating any frequencies above the specified Frequency value.
+
 ### ``DestroyAudio(int ChannelNumber)``
 Permanently destroys the audio channel.
 
