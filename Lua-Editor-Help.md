@@ -1,3 +1,5 @@
+### ***This page needs to be rewritten.***
+
 Although the in-game lua script editor is considerably rudimentary, it has a few features that can make working on scripts easier.
 
 ## Zoom In/Zoom Out
